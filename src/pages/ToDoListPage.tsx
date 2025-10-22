@@ -3,7 +3,6 @@ import { Header } from "../components/Header/Header";
 import { ToDoList } from "../components/ToDoList/ToDoList";
 import { ToDo } from "../models/todo-item";
 import { useState } from "react";
-import { stringify } from "querystring";
 
 export const ToDoListPage = () => {
   const [todos, setTodos] = useState<ToDo[]>([]);
@@ -34,7 +33,6 @@ export const ToDoListPage = () => {
 
   return (
     <>
-      <Header />
       <Form createNewToDo={createNewToDo} />
       <ToDoList todos={todos} upDateToDo={upDateToDo} deleteToDo={deleteToDo} />
     </>
